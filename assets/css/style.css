@@ -1,0 +1,115 @@
+/* ==========================================
+   Gestion d'école VPI : styles communs
+   ========================================== */
+
+/* 1. Couleurs : à changer ici pour tout le site */
+:root {
+    --vert: #0f5c4d;
+    --vert-fonce: #0a4338;
+    --ocre: #e0a030;
+    --fond: #f3f6f5;
+    --bordure: #dbe4e1;
+    --texte: #1d2b28;
+    --texte-clair: #5b6b67;
+}
+
+/* 2. Page : le pied de page reste toujours en bas */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: var(--fond);
+    color: var(--texte);
+}
+
+main {
+    flex-grow: 1;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+/* 3. Barre de navigation */
+.navbar-vpi {
+    background-color: var(--vert);
+}
+
+.navbar-vpi .navbar-brand {
+    font-weight: 600;
+}
+
+.logo-vpi {
+    background-color: var(--ocre);
+    color: var(--vert-fonce);
+    font-weight: 800;
+    padding: 0.2rem 0.5rem;
+    border-radius: 0.4rem;
+    margin-right: 0.35rem;
+}
+
+.navbar-vpi .nav-link {
+    color: rgba(255, 255, 255, 0.85);
+    padding: 0.5rem 0.75rem;
+    border-radius: 0.4rem;
+}
+
+.navbar-vpi .nav-link:hover,
+.navbar-vpi .nav-link.active {
+    color: white;
+    background-color: var(--vert-fonce);
+}
+
+/* 4. Cartes */
+.card {
+    border-color: var(--bordure);
+    border-radius: 0.75rem;
+    overflow: hidden;   /* garde les coins arrondis autour des tableaux */
+}
+
+/* 5. Tableaux */
+.table th {
+    color: var(--texte-clair);
+    font-size: 0.875rem;
+    font-weight: 600;
+}
+
+.table th,
+.table td {
+    padding: 0.8rem 1rem;
+    vertical-align: middle;
+}
+
+/* 6. Bouton principal */
+.btn-primary {
+    --bs-btn-bg: var(--vert);
+    --bs-btn-border-color: var(--vert);
+    --bs-btn-hover-bg: var(--vert-fonce);
+    --bs-btn-hover-border-color: var(--vert-fonce);
+    --bs-btn-active-bg: var(--vert-fonce);
+    --bs-btn-active-border-color: var(--vert-fonce);
+}
+
+/* 7. Formulaires */
+.form-label {
+    font-weight: 600;
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--vert);
+    box-shadow: 0 0 0 0.2rem rgba(15, 92, 77, 0.2);
+}
+
+/* 8. Pied de page */
+.footer-vpi {
+    background-color: white;
+    border-top: 1px solid var(--bordure);
+    color: var(--texte-clair);
+    font-size: 0.875rem;
+    text-align: center;
+    padding: 1rem 0;
+}
